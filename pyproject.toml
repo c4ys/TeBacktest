@@ -1,0 +1,13 @@
+[project]
+name = "tebacktest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.3.3",
+    "requests>=2.32.5",
+    "scikit-optimize>=0.10.2",
+    "ta-lib>=0.6.8",
+    "talipp>=2.7.0",
+]
